@@ -243,136 +243,6 @@
                 "类型": "国产视频$120#中文字幕$121#国产传媒$122#日本有码$123#日本无码$124#欧美无码$125#强干乱伦$126#制服诱惑$127#国产主播$128#激情动漫$129#明星换脸$130#抖阴视频$131#女优明星$132#网曝黑料$133#伦理三级$134#SM调教$135#极品魅黑$136#网红头条$137#韩国主播$138||兔子先生$96#杏吧传媒$95#麻豆传媒$94#香港三级$93#明星淫梦$92#美女主播$91#国产乱伦$90#国产探花$89#绿帽淫妻$88#国产精品$87#天美传媒$97#SA国际传媒$98#其他片商$99#中文字幕$100#性世界$101#扣扣传媒$102#果冻传媒$103#星空无线$104#精东影业$105#葫芦影业$106#蜜桃传媒$107#起点传媒$108#日本有码$109#高清无码$110#精品素人$111#精品动漫$112#欧美专区$113#怀旧av$114#SWAG$115#特色专区$116#网曝门事件$117#日本乱伦$118||日本有码$207#无码中文字幕$208#有码中文字幕$209#日本无码$210#国产视频$211#欧美高清$212#动漫剧情$213||AV解说$266#国产自拍$254#熟女人妻$255#萝莉少女$256#百合剧情$257#美乳巨乳$258#强歼乱伦$259#抖音视频$260#韩国主播$261#网红头条$262#网曝黑料$263#欧美无码$264#女优明星$265#欧美系列$252#卡通动漫$251#中文字幕$250#AI换脸$249#三级伦理$248#制服诱惑$247#麻豆传媒$246#无码专区$245#美女主播$253||男男$226#女女$227#日本无码$228#中文有码$229#黑人无码$230#欧美无码$231#海外主播$232#国产视频$233#明星换脸$234#萝莉少女$235#网红主播$236#探花系列$237#传媒拍摄$238#伦理三级$239#网曝黑料$240#激情动漫$241#VR视角$242#解说类$243||空||空||空||空"
             }
         },
-        ---
-        {
-            "key": "https://777170.xyz/%e4%b8%ad%e6%96%87%e5%ad%97%e5%b9%95/page/3/",
-            "name": "🔞SOAV",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "./lib/XBPQ.jar",
-            "spider": "./lib/XBPQ.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.5
-            },
-            "ext": {
-                "主页url": "https://www.wantav.co/",
-                "搜索url": "https://wantav.com/search/index/keyword/{wd}",
-                "数组": "data-video-uid=&&</div>",
-                "图片": "data-src=\"&&\"",
-                "标题": "alt=\"&&\"",
-                "副标题": "</i>&&</span>",
-                "链接": "href=\"&&\"",
-                "分类url": "https://777080.xyz/category/{cateId}/page/{catePg}/;;z",
-                "分类": "國產精選$國產精選#探花約炮$探花约炮"
-            }
-        },
-        {
-            "key": "csp_XYQHiker_av6k",
-            "name": "🔞JAV6K",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/av6k.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_javffm",
-            "name": "🔞JAVFFM",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/javffm.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_javtsunami",
-            "name": "🔞javtsunami",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/javtsunami.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "色花堂",
-            "name": "🔞色花堂",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "filterable": 1,
-            "ext": "./lib/色花堂1.json",
-            "jar": "./lib/XBPQ.jar"
-        },
-        {
-            "key": "csp_XYQHiker_苹果av",
-            "name": "🔞苹果av",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/苹果av.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "13AV",
-            "name": "🔞13AV",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "./lib/XBPQ.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.5
-            },
-            "ext": {
-                "主页url": "https://13av.com/",
-                "过滤词": ".mp4",
-                "数组": "\"col-6 col-sm-4 col-lg-3\"&&\"col-6 col-sm-4 col-lg-3\"",
-                "图片": "data-src=\"&&\"",
-                "标题": "href=\"*\">&&</a>",
-                "副标题": "class=\"label\">&&</span>",
-                "链接": "href=\"&&\"",
-                "简介": "⚠️慢点撸，皮要掉了！！！",
-                "分类url": "https://13av.com/type/{cateId}/{catePg}.html;;z",
-                "分类": "角色剧情$5#直接开啪$6#主奴调教$7#"
-            }
-        },
-        {
-            "key": "18j.tv",
-            "name": "🔞18j.tv",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "./lib/XBPQ.jar",
-            "spider": "./lib/XBPQ.jar",
-            "ext": {
-                "主页url": "https://18j.tv/",
-                "直接播放": "1",
-                "嗅探词": "index.m3u8#.mp4#m3u8#.m3u8#/tos/#.flv#video/tos",
-                "图片": "data-original=\"&&\"",
-                "标题": "title=\"&&\"",
-                "链接": "href=\"&&\"",
-                "分类url": "https://18j.tv/show/{cateId}/nid/1/page/{catePg}/sid/1/",
-                "分类": "国产$1#日韩$2#欧美$3#伦理$4#动漫$16"
-            }
-        },
         {
             "key": "csp_XYQHiker_18av",
             "name": "🔞18AV",
@@ -387,58 +257,7 @@
                 "ratio": 1.6
             }
         },
-        {
-            "key": "csp_XYQHiker_170av",
-            "name": "🔞170av",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/170av.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_300分类",
-            "name": "🔞300分类",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "jar": "./lib/Aoki.jar",
-            "filterable": 1,
-            "ext": "./lib/300分类.json"
-        },
-        {
-            "key": "csp_XYQHiker_444咖啡",
-            "name": "🔞444咖啡",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/444咖啡.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_airav",
-            "name": "🔞AirAV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/airav.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
+              {
             "key": "csp_XYQHiker_hohoj",
             "name": "🔞HOHOJ",
             "type": 3,
@@ -467,34 +286,6 @@
             }
         },
         {
-            "key": "csp_XYQHiker_MOTV",
-            "name": "🔞MOTV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/motv.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_owoAV",
-            "name": "🔞OWOAV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/owoav.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
             "key": "ppp",
             "name": "🔞ppp",
             "type": 3,
@@ -511,63 +302,7 @@
                 "分类url": "https://ppp.porn/categories/{cateId}/{catePg}/"
             }
         },
-        {
-            "key": "pronlulu",
-            "name": "🔞pronlulu",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "recordable": 0,
-            "jar": "./lib/XBPQ.jar",
-            "ext": {
-                "直接播放": "1",
-                "嗅探词": ".m3u8#.mp4",
-                "分类url": "https://www.pornlulu.com/cat/{cateId}?page={catePg}",
-                "分类": "國產自拍$263#中文字幕$48#日本有碼$269國產情色460#日本無碼$270#國產精品$249強姦亂倫$13#歐美精品$260#制服誘惑$92#蘿莉少女$103#成人動漫$274#美女主播$264#亞洲有碼$105#國產主播$268#國產視頻$304#巨乳美乳$93#歐美極品$266#自拍偷拍$28#騎兵有碼$261#無碼專區$254#抖陰視頻$25"
-            }
-        },
-        {
-            "key": "csp_XYQHiker_porn87",
-            "name": "🔞porn87",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/porn87.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_pornhub",
-            "name": "🔞pornhub",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/pornhub.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_pornlulu",
-            "name": "🔞PornLuLu",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/pornlulu.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
+            {
             "key": "csp_XYQHiker_qinav",
             "name": "🔞Qinav",
             "type": 3,
@@ -576,18 +311,6 @@
             "quickSearch": 0,
             "filterable": 0,
             "ext": "./lib/qinav.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "api.sexnguon.com",
-            "name": "🔞Sexnguon",
-            "type": 1,
-            "api": "http://api.sexnguon.com/api.php/provide/vod/",
-            "searchable": 1,
-            "recordable": 0,
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -635,69 +358,7 @@
                 "ratio": 1.6
             }
         },
-        {
-            "key": "csp_XYQHiker_hohoj",
-            "name": "🔞HOHOJ(XYQHiker)",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/hohoj.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XBPQ_伊人",
-            "name": "🔞伊人",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "./lib/XBPQ.jar",
-            "filterable": 1,
-            "ext": {
-                "分类url": "https://yiren96.cc/index.php/vod/type/id/{cateId}/page/{catePg}.html;;z",
-                "直接播放": "1",
-                "图片": "src=\"&&\"",
-                "分类": "中文字幕$11#国产视频$4#91精选$33#无码视频$8#欧美视频$5#动漫视频$30#伦理视频$9#精品AV$34#黑料吃瓜$35#AV解说$26#素人搭讪$7#JAV字幕$29#JAV丝袜$28#国产色情$39#高清日本$53#高清国产$54#高清传媒$55#情趣综艺$57#在线短剧$58#精选福利$87"
-            }
-        },
-        {
-            "key": "csp_XBPQ_癢癢",
-            "name": "🔞癢癢",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "./lib/XBPQ.jar",
-            "filterable": 1,
-            "ext": {
-                "分类url": "https://guochan.yangyangtv13.top/index.php/vod/show/id/{cateId}/page/{catePg}.html",
-                "直接播放": "1",
-                "图片": "data-original=\"&&\"",
-                "分类": "自拍偷拍$58#绿帽淫妻$59#国产视频$51#主播大秀$52#抖阴视频$41#网红头条$37#网曝黑料$36#AI换脸$32#女优明星$53#日本无码$39#中文字幕$40#日本有码$38#葫芦影业$48#蜜桃传媒$49#杏吧传媒$50#天美传媒$44"
-            }
-        },
-        {
-            "key": "hav6.beauty",
-            "name": "🔞黄AV",
-            "type": 0,
-            "api": "https://www.pgxdy.com/api/xml.php",
-            "searchable": 1,
-            "recordable": 0,
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "HiPianZhiBo",
-            "name": "🔞嗨片",
-            "type": 3,
-            "api": "csp_HiPianZhiBo",
-            "filterable": 1,
-            "jar": "./lib/1827140.jar"
-        },
-        {
+              {
             "key": "kanav",
             "name": "🔞看AV",
             "type": 3,
@@ -710,26 +371,6 @@
             }
         },
         {
-            "key": "XMVideo",
-            "name": "🔞熊猫视频",
-            "type": 3,
-            "api": "csp_XMVideo",
-            "filterable": 1,
-            "jar": "./lib/1827140.jar"
-        },
-        {
-            "key": "女优色库",
-            "name": "🔞女优色库",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "./lib/XBPQ.jar",
-            "spider": "./lib/XBPQ.jar",
-            "style": {
-                "ratio": 1.7
-            },
-            "ext": "./lib/女优7220.json"
-        },
-        {
             "key": "csp_XYQHiker_日日撸",
             "name": "🔞日日撸",
             "type": 3,
@@ -738,34 +379,6 @@
             "quickSearch": 0,
             "filterable": 0,
             "ext": "./lib/日日撸.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_台湾kiss",
-            "name": "🔞台湾kiss",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/台湾kiss.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_正妹AV",
-            "name": "🔞正妹AV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/正妹av.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.6
@@ -786,48 +399,6 @@
             }
         },
         {
-            "key": "csp_XYQHiker_朱古力",
-            "name": "🔞朱古力",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/朱古力.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_杏吧视频",
-            "name": "🔞杏吧视频",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/杏吧视频.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_丽丽AV",
-            "name": "🔞丽丽AV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/丽丽av.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
             "key": "csp_XYQHiker_黄色仓库123",
             "name": "🔞黄色仓库123✈️🔗",
             "type": 3,
@@ -841,62 +412,8 @@
                 "ratio": 1.6
             }
         },
-        {
-            "key": "csp_XYQHiker_黄色仓库la",
-            "name": "🔞黄色仓库啦✈️🔗",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/黄色仓库啦.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_紫色成人",
-            "name": "🔞紫色成人",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/紫色成人.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_酷爱成人网>",
-            "name": "🔞酷爱成人网✈️",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/酷爱成人网.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_鲨鱼av",
-            "name": "百度贴吧-软件分享吧",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "./lib/鲨鱼av.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        }
+
+
     ],
     "parses": [
         {
