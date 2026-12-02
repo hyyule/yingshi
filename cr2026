@@ -23,6 +23,19 @@
                 "type": "rect",
                 "ratio": 1.8
             }
+        {
+            "key": "csp_XYQHiker_kanav",
+            "name": "🔞KANAV",
+            "type": 3,
+            "api": "csp_XYQHiker",
+            "searchable": 1,
+            "quickSearch": 0,
+            "filterable": 0,
+            "ext": "./lib/kanav.json",
+            "style": {
+                "type": "rect",
+                "ratio": 1.6
+            }
     {
       "key": "*淫水机资源",
       "name": "🔞淫水机",
