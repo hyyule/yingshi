@@ -10,15 +10,19 @@
       "quickSearch": 1,
       "filterable": 1
     },
-  {
-            "key": "18AV",
-            "name": "🔞18AV(翻）",
-            "playUrl": "json:http://127.0.0.1:7891/parse/?thread=0&proxy=&url=",
+        {
+            "key": "csp_XYQHiker_52av论坛",
+            "name": "🔞52av论坛(XYQHiker)",
             "type": 3,
-            "jar": "./lib/pg.jar",
-            "api": "csp_Eighteen",
-            "searchable": 0
-        },
+            "api": "csp_XYQHiker",
+            "searchable": 1,
+            "quickSearch": 0,
+            "filterable": 0,
+            "ext": "./lib/52av2.json",
+            "style": {
+                "type": "rect",
+                "ratio": 1.8
+            }
     {
       "key": "*淫水机资源",
       "name": "🔞淫水机",
