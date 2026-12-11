@@ -14,20 +14,16 @@
     }
   ],
   "sites": [
-    {
-      "key": "douban",
-      "name": "🎬豆瓣┃推荐反馈群：https://t.me/diaosikaifei",
-      "type": 3,
-      "api": "csp_Douban",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 0,
-      "ext": {
-        "danmu": true,
-        "danmu_api": "https://dm.211.li/nonay"
-      }
-    },
+        {
+            "key": "YuLe",
+            "name": "YuLe2026",
+            "type": 3,
+            "api": "csp_DouDouGuard",
+            "indexs": 1,
+            "searchable": 0,
+            "quickSearch": 0,
+            "changeable": 0
+        },
     {
       "key": "config",
       "name": "🔧网盘┃授权扫码",
