@@ -2,13 +2,7 @@
   "spider": "https://oss-chat-bucket.oss-cn-beijing.aliyuncs.com/picture/console/chatres/7fd101e440d84afa8608480893e72180oCgWiEVQ.png;md5;4B74171CFB485CC25E9B6678FAECE968",
   "logo": "https://i.guancha.cn/bbs/2026/10/31/20261031121318i8530aef7.jpg",
   "wallpaper": "https://www.yumus.cn/api/?brand=360&type=0",
-  "lives": [
-    {
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8066.0 Safari/537.36",
-      "click": "(function(){var n=0,t=setInterval(function(){var e=document.querySelector('.c-container'),v=e&&e.__vue__;if(v&&typeof v.onInitPlayVideo==='function'){clearInterval(t);v.onInitPlayVideo();}else if(++n>50)clearInterval(t);},200);})()",
-      "timeout": 7
-    }
-  ],
+
   "sites": [
         {
             "key": "YuLe",
