@@ -25,16 +25,6 @@
             "changeable": 0
         },
     {
-      "key": "config",
-      "name": "🔧网盘┃授权扫码",
-      "type": 3,
-      "api": "csp_PanConfig",
-      "searchable": 0,
-      "ext": {
-        "danmu": true
-      }
-    },
-    {
       "key": "HJZhenCai",
       "name": "🍎花卷┃网盘不卡4K",
       "type": 3,
