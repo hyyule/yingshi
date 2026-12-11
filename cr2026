@@ -2,9 +2,10 @@
 //     YuLe2026
 
 //     当前接口：http://fty.xxooo.cf/tv
+ 
 {
-    "spider": "https://oss4liview.moji.com/thd_file/2026/05/14/7443fdcc54d4aebef5998487590ed758.jpg;md5;0370a162a1edc618a5fe426160f8cf89",
-    "wallpaper": "https://深色壁纸.xxooo.cf/",
+    "spider": "https://oss-chat-bucket.oss-cn-beijing.aliyuncs.com/picture/console/chatres/7fd101e440d84afa8608480893e72180oCgWiEVQ.png;md5;4B74171CFB485CC25E9B6678FAECE968",
+  "logo": "https://i.guancha.cn/bbs/2026/10/31/20261031121318i8530aef7.jpg",
     "sites": [
         {
             "key": "YuLe",
