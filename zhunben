@@ -3,8 +3,10 @@
 
 //     当前接口：http://fty.xxooo.cf/tv
 {
-    "spider": "https://oss4liview.moji.com/thd_file/2026/05/14/7443fdcc54d4aebef5998487590ed758.jpg;md5;0370a162a1edc618a5fe426160f8cf89",
-    "wallpaper": "https://深色壁纸.xxooo.cf/",
+ "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg;md5;b87ec65ba7679c471616f968b28389c1",
+    "wallpaper": "https://www.loliapi.com/acg/",
+    "logo": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3CEAE9E_773_wexfnw_20250911190012684newMediaFile.gif",
+
     "sites": [
         {
             "key": "YuLe",
