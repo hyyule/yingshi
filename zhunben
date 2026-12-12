@@ -6,7 +6,7 @@
         {
             "key": "Douban",
             "name": "🐮【免费分享】🐮",
-            "type": 3,
+            "type": 3, 
             "api": "csp_NewDouBanGuard",
             "indexs": 1,
             "searchable": 0,
