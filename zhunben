@@ -4,7 +4,7 @@
     "logo": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3CEAE9E_773_wexfnw_20250911190012684newMediaFile.gif",
     "sites": [
         {
-            "key": "YuLe2026",
+            "key": "Douban",
             "name": "YuLe2026",
             "type": 3,
             "api": "csp_NewDouBanGuard",
@@ -14,7 +14,7 @@
             "filterable": 0,
             "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
         }, {
-            "key": "YuLe",
+            "key": "Doubanaaaa",
             "name": "🐮【更新日期:20261212】🐮",
             "type": 3,
             "api": "csp_NewDouBanGuard",
